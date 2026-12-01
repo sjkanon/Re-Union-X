@@ -2,6 +2,8 @@
 
 > **[fork sjkanon]** Toevoeging in deze fork, niet van het Re-Union X-team. Alles staat in `linux/`, zodat
 > `git merge upstream/main` schoon blijft. Officieel ondersteunt het team alleen Windows + LDPlayer 9.5.37.
+>
+> **Alleen spelen?** Volg het korte [STAPPENPLAN.md](STAPPENPLAN.md).
 
 ## Wat je nodig hebt
 
